@@ -1,0 +1,37 @@
+《迷雾档案——校园线索推理与多结局探索 App》安装包说明
+============================================================
+
+一、安装包信息
+- 文件：MistyFiles-20230313122-v1.0.0.hap
+- 应用名称：迷雾档案
+- 包名（bundleName）：com.example.examproject
+- 入口 Ability：EntryAbility
+- 版本：1.0.0（versionCode 1000000）
+- 适用系统：HarmonyOS 5.0.5(17) / API 17（与工程 compatibleSdkVersion / targetSdkVersion 一致）
+- 大小：694,962 字节
+- SHA-256：34a5ff331871360602cb32a0c2196c5a7b3ca92ab88b02e42f393a3177551ef7
+- 说明：本包为未签名调试 HAP，可直接安装到本机 HarmonyOS 5.0.5 模拟器（Huawei_Phone，127.0.0.1:5555）；如需安装到真机，请用 DevEco Studio 为工程配置自动签名后重新构建。
+
+二、安装前提
+1. 已启动 HarmonyOS 模拟器（本机路径 E:\huawei\Huawei_Phone）或已连接真机；
+2. 本机存在 hdc：E:\DevEco Studio\sdk\default\openharmony\toolchains\hdc.exe；
+3. 在终端执行以下命令可看到设备（模拟器通常为 127.0.0.1:5555）：
+   "E:\DevEco Studio\sdk\default\openharmony\toolchains\hdc.exe" list targets
+
+三、安装方式一（双击脚本，推荐 Windows）
+双击本目录下的 install_hap.bat：
+  1) 自动执行 hdc install -r MistyFiles-20230313122-v1.0.0.hap；
+  2) 安装成功后执行 aa start -a EntryAbility -b com.example.examproject 启动应用。
+
+四、安装方式二（命令行，Git Bash）
+HDC="/e/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe"
+"$HDC" list targets
+"$HDC" install -r "release/MistyFiles-20230313122-v1.0.0.hap"
+"$HDC" shell aa start -a EntryAbility -b com.example.examproject
+
+五、卸载
+"$HDC" uninstall com.example.examproject
+
+六、首次启动与数据
+- 应用启动后进入首页；若本机已有自动存档，首页显示「继续调查 · 阶段 · 线索 x/9 · 推理 x/3」。
+- 所有进度保存在本机 Preferences（实例 misty_files_store），卸载应用会同时清除存档。

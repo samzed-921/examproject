@@ -7,6 +7,27 @@
 
 ---
 
+## 安装包（release/）
+
+最新构建的 HarmonyOS 安装包（HAP）保存在项目目录中：
+
+- **文件**：[release/MistyFiles-20230313122-v1.0.0.hap](release/MistyFiles-20230313122-v1.0.0.hap)
+- **应用**：迷雾档案（包名 `com.example.examproject`，入口 `EntryAbility`，版本 1.0.0，约 0.7 MB）
+- **已验证**：HarmonyOS 5.0.5(17) 模拟器上 `hdc install -r` 安装成功并正常启动
+
+安装（模拟器已在线）：
+
+```bash
+HDC="/e/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe"
+"$HDC" list targets                       # 应显示 127.0.0.1:5555
+"$HDC" install -r "release/MistyFiles-20230313122-v1.0.0.hap"
+"$HDC" shell aa start -a EntryAbility -b com.example.examproject
+```
+
+Windows 下也可直接双击 [`release/install_hap.bat`](release/install_hap.bat) 自动安装并启动；详细说明与校验信息见 [`release/安装说明.txt`](release/安装说明.txt)。该 HAP 为未签名调试包，可直接安装到本机模拟器；安装到真机需在 DevEco Studio 中配置自动签名后重新构建。
+
+---
+
 ## 功能特性
 
 | 模块 | 说明 |
@@ -202,6 +223,10 @@ examproject/
 │   ├── demo.mp4                           真实屏幕帧合成的演示视频
 │   ├── images/architecture.png、flow.png
 │   └── screenshots/                       真机/模拟器运行截图
+├── release/
+│   ├── MistyFiles-20230313122-v1.0.0.hap  可安装 HAP 安装包（约 0.7 MB）
+│   ├── install_hap.bat                    Windows 一键安装并启动脚本
+│   └── 安装说明.txt                       安装包信息、校验值与安装/卸载步骤
 ├── 鸿蒙高级应用开发工程师认证-20230313122-杨宇程-期末大作业报告.docx
 ├── build-profile.json5 / oh-package.json5 / hvigorfile.ts / hvigor/
 └── README.md
@@ -218,6 +243,7 @@ examproject/
 | 系统架构图 / 业务流程图 | [docs/images/architecture.png](docs/images/architecture.png)、[docs/images/flow.png](docs/images/flow.png) |
 | 单元测试结果 | [docs/test-result.txt](docs/test-result.txt) |
 | 演示录屏 | [docs/demo.mp4](docs/demo.mp4) |
+| 安装包（HAP） | [release/MistyFiles-20230313122-v1.0.0.hap](release/MistyFiles-20230313122-v1.0.0.hap) |
 | 运行截图 | [docs/screenshots/](docs/screenshots/) |
 
 > 报告由 `scripts/make_report.py` 根据本仓库真实 `git log`、实际测试结果与截图生成；本版本对应 `STUDENT_NAME=杨宇程 STUDENT_ID=20230313122 CLASS_NAME=23物联1 python scripts/make_report.py`，如需修改封面信息可重新执行脚本。
