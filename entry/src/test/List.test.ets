@@ -1,5 +1,7 @@
-import localUnitTest from './LocalUnit.test';
+import gameEngineTest from './GameEngine.test';
+import saveManagerTest from './SaveManager.test';
 
 export default function testsuite() {
-  localUnitTest();
+  gameEngineTest();
+  saveManagerTest();
 }
