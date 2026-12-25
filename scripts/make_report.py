@@ -3,7 +3,7 @@
 
 Usage:
   python scripts/make_report.py
-  STUDENT_NAME=张三 STUDENT_ID=20230312160 python scripts/make_report.py
+  STUDENT_NAME=杨宇程 STUDENT_ID=20230313122 CLASS_NAME=23物联1 python scripts/make_report.py
 """
 import os
 import re
@@ -28,6 +28,7 @@ IMAGES = os.path.join(ROOT, "docs", "images")
 
 STUDENT_NAME = os.environ.get("STUDENT_NAME", "姓名")
 STUDENT_ID = os.environ.get("STUDENT_ID", "学号")
+CLASS_NAME = os.environ.get("CLASS_NAME", "23物联1/2")
 GITHUB_USER = "samzed-921"
 REPO_URL = "https://github.com/samzed-921/examproject"
 
@@ -331,7 +332,7 @@ def build_cover(doc):
         ("课程名称", "鸿蒙高级应用开发工程师认证"),
         ("学    院", "信息工程学院"),
         ("专    业", "物联网工程（华为班）"),
-        ("班    级", "23物联1/2"),
+        ("班    级", CLASS_NAME),
         ("学生姓名", STUDENT_NAME),
         ("学    号", STUDENT_ID),
         ("指导教师", "王  旗"),
