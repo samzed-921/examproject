@@ -13,3 +13,6 @@
 /playthrough.log
 /.tmp_*
 **/__pycache__/
+
+# Word deliverables are submitted separately, not stored in the repository
+/*.docx

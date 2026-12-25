@@ -227,7 +227,6 @@ examproject/
 │   ├── MistyFiles-20230313122-v1.0.0.hap  可安装 HAP 安装包（约 0.7 MB）
 │   ├── install_hap.bat                    Windows 一键安装并启动脚本
 │   └── 安装说明.txt                       安装包信息、校验值与安装/卸载步骤
-├── 鸿蒙高级应用开发工程师认证-20230313122-杨宇程-期末大作业报告.docx
 ├── build-profile.json5 / oh-package.json5 / hvigorfile.ts / hvigor/
 └── README.md
 ```
@@ -239,14 +238,14 @@ examproject/
 | 文档 | 路径 |
 | --- | --- |
 | 软件需求说明书 | [docs/软件需求说明书.md](docs/软件需求说明书.md) |
-| 期末大作业个人报告（Word） | [鸿蒙高级应用开发工程师认证-20230313122-杨宇程-期末大作业报告.docx](鸿蒙高级应用开发工程师认证-20230313122-杨宇程-期末大作业报告.docx)（20230313122 · 杨宇程 · 23物联1） |
+| 期末大作业个人报告（Word） | 作为学习通附件单独提交，不纳入仓库；可由 `scripts/make_report.py` 重新生成（20230313122 · 杨宇程 · 23物联1） |
 | 系统架构图 / 业务流程图 | [docs/images/architecture.png](docs/images/architecture.png)、[docs/images/flow.png](docs/images/flow.png) |
 | 单元测试结果 | [docs/test-result.txt](docs/test-result.txt) |
 | 演示录屏 | [docs/demo.mp4](docs/demo.mp4) |
 | 安装包（HAP） | [release/MistyFiles-20230313122-v1.0.0.hap](release/MistyFiles-20230313122-v1.0.0.hap) |
 | 运行截图 | [docs/screenshots/](docs/screenshots/) |
 
-> 报告由 `scripts/make_report.py` 根据本仓库真实 `git log`、实际测试结果与截图生成；本版本对应 `STUDENT_NAME=杨宇程 STUDENT_ID=20230313122 CLASS_NAME=23物联1 python scripts/make_report.py`，如需修改封面信息可重新执行脚本。
+> 个人报告不存放在仓库中（学习通附件单独提交），可由 `scripts/make_report.py` 根据本仓库真实 `git log`、实际测试结果与截图生成；本版本对应 `STUDENT_NAME=杨宇程 STUDENT_ID=20230313122 CLASS_NAME=23物联1 python scripts/make_report.py`。
 
 ---
 
