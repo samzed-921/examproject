@@ -10,3 +10,6 @@
 /.clang-tidy
 **/.test
 /.appanalyzer
+/playthrough.log
+/.tmp_*
+**/__pycache__/

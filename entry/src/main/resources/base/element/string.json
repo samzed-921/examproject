@@ -2,15 +2,15 @@
   "string": [
     {
       "name": "module_desc",
-      "value": "module description"
+      "value": "迷雾档案——校园线索推理与多结局探索应用"
     },
     {
       "name": "EntryAbility_desc",
-      "value": "description"
+      "value": "通过场景探索、线索收集、人物对话与推理选择调查校园失窃谜案"
     },
     {
       "name": "EntryAbility_label",
-      "value": "label"
+      "value": "迷雾档案"
     }
   ]
 }

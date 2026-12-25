@@ -25,6 +25,18 @@ export default class EntryAbility extends UIAbility {
       }
       hilog.info(DOMAIN, 'testTag', 'Succeeded in loading the content.');
     });
+    try {
+      windowStage.getMainWindowSync().setWindowSystemBarProperties({
+        statusBarColor: '#0A1222',
+        navigationBarColor: '#080D18',
+        statusBarContentColor: '#F3EAD8',
+        navigationBarContentColor: '#F3EAD8'
+      }).catch(() => {
+        hilog.warn(DOMAIN, 'testTag', 'Failed to set system bar properties.');
+      });
+    } catch (e) {
+      hilog.warn(DOMAIN, 'testTag', 'Failed to set system bar properties.');
+    }
   }
 
   onWindowStageDestroy(): void {
